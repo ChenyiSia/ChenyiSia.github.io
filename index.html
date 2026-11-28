@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free mathematics lecture notes and reading materials on differential and symplectic geometry.">
+  <title>Mathematics Reading Room</title>
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+  <style>
+    :root { color-scheme: light; --paper: #faf9f4; --ink: #202b28; --green: #285e4c; --muted: #56605b; --rule: #c9cfc4; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.55 Georgia, "Times New Roman", serif; }
+    .wrap { width: min(69rem, 90%); margin-inline: auto; }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:focus-visible { outline: 3px solid #a14921; outline-offset: 3px; }
+    .skip { position: absolute; left: 1rem; top: -8rem; background: white; padding: .6rem; }
+    .skip:focus { top: 1rem; z-index: 2; }
+    .mast, .metadata, nav, .actions, footer, figcaption { font-family: system-ui, sans-serif; }
+    .mast { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; border-bottom: 1px solid var(--rule); font-size: .85rem; }
+    .brand { display: flex; align-items: center; gap: .65rem; font-weight: 650; }
+    .mark { display: grid; place-items: center; border: 1px solid var(--green); color: var(--green); width: 1.9rem; height: 1.9rem; font: italic 1.55rem Georgia, serif; }
+    header { display: flex; justify-content: space-between; gap: 2rem; align-items: center; padding: clamp(2.6rem, 6vw, 5rem) 0; border-bottom: 2px solid var(--green); }
+    h1, h2, h3 { font-weight: 400; margin: 0; line-height: 1.15; }
+    h1 { font-size: clamp(3.1rem, 7vw, 5.8rem); letter-spacing: -.055em; }
+    h1 em { color: var(--green); font-weight: normal; }
+    header p { max-width: 35rem; font-size: 1.15rem; margin: 1.35rem 0 0; }
+    figure { margin: 0; width: min(30%, 18rem); flex-shrink: 0; text-align: center; color: var(--green); }
+    figure svg { width: 100%; display: block; }
+    figcaption { font-size: .76rem; }
+    .catalog { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr); gap: 3rem; padding: 2.6rem 0; }
+    nav h2 { font: 650 .75rem system-ui, sans-serif; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 1rem; }
+    nav a { display: block; width: fit-content; font-size: .94rem; padding: .35rem 0; }
+    .topic + .topic { margin-top: 2.6rem; }
+    .topic h2 { color: var(--green); font-size: 1.8rem; padding-bottom: .65rem; border-bottom: 1px solid var(--rule); }
+    article { padding-top: 1.1rem; }
+    article + article { margin-top: 1.3rem; border-top: 1px dotted var(--rule); }
+    .metadata { margin: 0 0 .45rem; color: var(--muted); font-size: .78rem; }
+    h3 { font-size: 1.42rem; }
+    article p { margin: .65rem 0 1rem; max-width: 65ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+    .actions a { display: inline-flex; align-items: center; padding: .45rem .9rem; min-height: 2.5rem; border: 1px solid var(--green); border-radius: 3px; text-decoration: none; font-size: .85rem; }
+    .pdf { background: var(--green); color: white; }
+    .actions a:hover { background: #193f34; color: white; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; border-top: 1px solid var(--rule); padding: 1.25rem 0 2rem; color: var(--muted); font-size: .8rem; }
+    @media (max-width: 44rem) {
+      figure { display: none; }
+      .catalog { grid-template-columns: 1fr; gap: 2rem; padding: 1.75rem 0; }
+      nav ul { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; }
+    }
+    nav ul { list-style: none; padding: 0; margin: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#notes">Skip to notes</a>
+  <div class="wrap">
+    <div class="mast">
+      <span class="brand"><span class="mark" aria-hidden="true">ℳ</span> Mathematics</span>
+      <a href="#topics">Browse by topic</a>
+    </div>
+    <header>
+      <div>
+        <h1>Mathematics<br><em>Reading Room</em></h1>
+        <p>Welcome to my collection of free lecture notes and reading materials on geometry, from smooth manifolds to Hamiltonian mechanics.</p>
+        <!-- Optional: add your own GitHub profile or mailto link in a paragraph here. -->
+      </div>
+      <figure>
+        <svg viewBox="0 0 300 192" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="currentColor" stroke-width=".78"><path d="M150 39 Q82 -33 14 95"/>
+            <path d="M156.8 51.3 Q88.8 -20.7 20.8 107.3"/>
+            <path d="M163.6 62.6 Q95.6 -9.4 27.6 118.6"/>
+            <path d="M170.4 72.9 Q102.4 0.9 34.4 128.9"/>
+            <path d="M177.2 82.2 Q109.2 10.2 41.2 138.2"/>
+            <path d="M184 90.5 Q116 18.5 48 146.5"/>
+            <path d="M190.8 97.8 Q122.8 25.8 54.8 153.8"/>
+            <path d="M197.6 104.1 Q129.6 32.1 61.6 160.1"/>
+            <path d="M204.4 109.4 Q136.4 37.4 68.4 165.4"/>
+            <path d="M211.2 113.7 Q143.2 41.7 75.2 169.7"/>
+            <path d="M218 117 Q150 45 82 173"/>
+            <path d="M224.8 119.3 Q156.8 47.3 88.8 175.3"/>
+            <path d="M231.6 120.6 Q163.6 48.6 95.6 176.6"/>
+            <path d="M238.4 120.9 Q170.4 48.9 102.4 176.9"/>
+            <path d="M245.2 120.2 Q177.2 48.2 109.2 176.2"/>
+            <path d="M252 118.5 Q184 46.5 116 174.5"/>
+            <path d="M258.8 115.8 Q190.8 43.8 122.8 171.8"/>
+            <path d="M265.6 112.1 Q197.6 40.1 129.6 168.1"/>
+            <path d="M272.4 107.4 Q204.4 35.4 136.4 163.4"/>
+            <path d="M279.2 101.7 Q211.2 29.7 143.2 157.7"/>
+            <path d="M286 95 Q218 23 150 151"/>
+            <path d="M150 39 Q218 167 286 95"/>
+            <path d="M143.2 32.3 Q211.2 160.3 279.2 88.3"/>
+            <path d="M136.4 26.6 Q204.4 154.6 272.4 82.6"/>
+            <path d="M129.6 21.9 Q197.6 149.9 265.6 77.9"/>
+            <path d="M122.8 18.2 Q190.8 146.2 258.8 74.2"/>
+            <path d="M116 15.5 Q184 143.5 252 71.5"/>
+            <path d="M109.2 13.8 Q177.2 141.8 245.2 69.8"/>
+            <path d="M102.4 13.1 Q170.4 141.1 238.4 69.1"/>
+            <path d="M95.6 13.4 Q163.6 141.4 231.6 69.4"/>
+            <path d="M88.8 14.7 Q156.8 142.7 224.8 70.7"/>
+            <path d="M82 17 Q150 145 218 73"/>
+            <path d="M75.2 20.3 Q143.2 148.3 211.2 76.3"/>
+            <path d="M68.4 24.6 Q136.4 152.6 204.4 80.6"/>
+            <path d="M61.6 29.9 Q129.6 157.9 197.6 85.9"/>
+            <path d="M54.8 36.2 Q122.8 164.2 190.8 92.2"/>
+            <path d="M48 43.5 Q116 171.5 184 99.5"/>
+            <path d="M41.2 51.8 Q109.2 179.8 177.2 107.8"/>
+            <path d="M34.4 61.1 Q102.4 189.1 170.4 117.1"/>
+            <path d="M27.6 71.4 Q95.6 199.4 163.6 127.4"/>
+            <path d="M20.8 82.7 Q88.8 210.7 156.8 138.7"/>
+            <path d="M14 95 Q82 223 150 151"/></g>
+        </svg>
+        <figcaption>Saddle surface · <i>z</i> = <i>x</i>² − <i>y</i>²</figcaption>
+      </figure>
+    </header>
+    <main class="catalog">
+      <nav id="topics" aria-labelledby="topic-title">
+        <h2 id="topic-title">Browse by topic</h2>
+        <ul>
+          <!-- Add a category link here. Its href must match the new section's id with a leading #. -->
+          <li><a href="#differential-geometry">Differential Geometry</a></li>
+          <li><a href="#symplectic-geometry">Symplectic Geometry</a></li>
+          <li><a href="#reference-materials">Reference Materials</a></li>
+        </ul>
+      </nav>
+      <div id="notes" tabindex="-1">
+        <!-- ADD A CATEGORY: Copy a whole section.topic below. Give it a unique id, edit its h2, and add the matching navigation link above.
+             ADD A NOTE: Copy one article into the desired section. Edit its title, description, status, and both date formats.
+             ADD FILES: Place PDFs and optional .tex files in notes/ beside this index.html. Match the exact filename and capitalization in href.
+             Update each link's aria-label with the note title. Remove the LaTeX source link if you only share the PDF.
+             INLINE MATH: Write TeX between dollar signs, for example $\omega$ or $T^*Q$. -->
+        <section class="topic" id="differential-geometry">
+          <h2>Differential Geometry</h2>
+          <article>
+            <p class="metadata">Revised notes · <time datetime="2026-11-18">18 Nov 2026</time></p>
+            <h3>Smooth Manifolds and Tangent Spaces</h3>
+            <p>Work through the sphere in two coordinate charts, then use the transition map to see how a tangent vector changes coordinates.</p>
+            <div class="actions">
+              <a class="pdf" href="notes/manifolds-and-tangent-spaces.pdf" aria-label="PDF of Smooth Manifolds and Tangent Spaces">PDF</a>
+              <a href="notes/manifolds-and-tangent-spaces.tex" aria-label="LaTeX source for Smooth Manifolds and Tangent Spaces">LaTeX source</a>
+            </div>
+          </article>
+        </section>
+        <section class="topic" id="symplectic-geometry">
+          <h2>Symplectic Geometry</h2>
+          <article>
+            <p class="metadata">Working draft · <time datetime="2026-11-24">24 Nov 2026</time></p>
+            <h3>Symplectic Geometry Lecture Notes</h3>
+            <p>Starting from the phase space $T^*Q$, construct its canonical two-form $\omega$ and follow a harmonic oscillator along its Hamiltonian flow.</p>
+            <div class="actions">
+              <a class="pdf" href="notes/symplectic-geometry.pdf" aria-label="PDF of Symplectic Geometry Lecture Notes">PDF</a>
+              <a href="notes/symplectic-geometry.tex" aria-label="LaTeX source for Symplectic Geometry Lecture Notes">LaTeX source</a>
+            </div>
+          </article>
+        </section>
+        <section class="topic" id="reference-materials">
+          <h2>Reference Materials</h2>
+          <article>
+            <p class="metadata">Reference sheet · <time datetime="2026-11-12">12 Nov 2026</time></p>
+            <h3>A Field Guide to Differential Forms</h3>
+            <p>A compact reference for wedge products, pullbacks, and the exterior derivative, with a worked example of $d^2=0$ in local coordinates.</p>
+            <div class="actions">
+              <a class="pdf" href="notes/differential-forms-reference.pdf" aria-label="PDF of A Field Guide to Differential Forms">PDF</a>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+    <!-- Update the copyright credit and the revision date when you edit the catalog. -->
+    <footer>
+      <span>© 2026 Mathematics Reading Room</span>
+      <span>Last updated <time datetime="2026-11-29">29 November 2026</time></span>
+    </footer>
+  </div>
+</body>
+</html>
